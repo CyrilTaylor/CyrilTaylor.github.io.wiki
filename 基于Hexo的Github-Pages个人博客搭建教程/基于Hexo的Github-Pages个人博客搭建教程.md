@@ -51,7 +51,7 @@ Hexo是基于Node.js的，而且blog管理是通过git管理的，所以Hexo需�
 
         首先从官网下载页面<https://nodejs.org/zh-cn/download>下载安装包，此处以便携式包为例，假如选用安装包方式，则直接双击安装后，跳到第4步校验Node.js是否有效安装即可
 
-        ![Node.js下载页面](./resources/Node.js下载页面.png)
+        ![Node.js下载页面](https://raw.githubusercontent.com/wiki/CyrilTaylor/CyrilTaylor.github.io/%E5%9F%BA%E4%BA%8EHexo%E7%9A%84Github-Pages%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B/resources/Node.js%E4%B8%8B%E8%BD%BD%E9%A1%B5%E9%9D%A2.png)
 
         便携式包名字为Windows 二进制文件 (.zip)，可以根据自己的系统版本，选择32位或者64位的。
 
@@ -64,7 +64,7 @@ Hexo是基于Node.js的，而且blog管理是通过git管理的，所以Hexo需�
 
         在任意位置打开PowerShell或者CMD，输入node -v，假如正确显示版本号，则表示安装成功
 
-        ![Node.js版本号](./resources/Node.js版本号.png)
+        ![Node.js版本号](https://raw.githubusercontent.com/wiki/CyrilTaylor/CyrilTaylor.github.io/%E5%9F%BA%E4%BA%8EHexo%E7%9A%84Github-Pages%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B/resources/Node.js%E7%89%88%E6%9C%AC%E5%8F%B7.png)
 
 - Ubuntu
 
