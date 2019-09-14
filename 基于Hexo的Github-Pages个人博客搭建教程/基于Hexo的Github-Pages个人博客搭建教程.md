@@ -211,24 +211,24 @@ hexo new默认创建的是post类型的博客文章，有些主题包含分类�
 
     - 配置
 
-    在Hexo工程的根目录下的_config.yml添加如下配置
+        在Hexo工程的根目录下的_config.yml添加如下配置
 
-    ```yaml
-    search:
-        path: search.xml
-        field: post
-        content: true
+        ```yaml
+        search:
+            path: search.xml
+            field: post
+            content: true
 
-        # 配置说明
-        # path: 生成的数据文件路径，假如文件扩展名是.json，生成的数据是json格式的，否则就是xml格式的
-        # field: 包含的搜索范围，默认是只包含post类型的
-        #   - post 只包含post下的文章
-        #   - page 只包含page下的文章
-        #   - all  包含所有的post和page下的文章
-        # content: 数据包含的内容，true，则包含文章内的所有内容，false，则不包含文章的主体内容部分
-    ```
+            # 配置说明
+            # path: 生成的数据文件路径，假如文件扩展名是.json，生成的数据是json格式的，否则就是xml格式的
+            # field: 包含的搜索范围，默认是只包含post类型的
+            #   - post 只包含post下的文章
+            #   - page 只包含page下的文章
+            #   - all  包含所有的post和page下的文章
+            # content: 数据包含的内容，true，则包含文章内的所有内容，false，则不包含文章的主体内容部分
+        ```
 
-    假如不希望某一篇文章不被搜索检索，可以在文章的Front-matter中添加`indexing: false`参数。
+        假如不希望某一篇文章不被搜索检索，可以在文章的Front-matter中添加`indexing: false`参数。
 
 3. 中文链接转换
 
